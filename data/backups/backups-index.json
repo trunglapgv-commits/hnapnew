@@ -1,0 +1,118 @@
+{
+  "retentionDays": 30,
+  "autoDailyEnabled": true,
+  "lastBackupAt": "2026-12-23T12:22:10.806Z",
+  "lastBackupStatus": "success",
+  "snapshots": [
+    {
+      "id": "bkp-my03rhiu-70f82e",
+      "type": "pre_restore",
+      "createdAt": "2026-12-23T12:22:10.806Z",
+      "createdByUid": "u-admin",
+      "createdByName": "Huỳnh Trung Lập",
+      "status": "success",
+      "sizeBytes": 332384,
+      "checksumSha256": "4c789d65c5aab3318f4e23fc2748d1c732903fe97d5347d27581ccb8dc20d0d1",
+      "attachmentsCount": 0,
+      "dbVersion": 11,
+      "counts": {
+        "campuses": 3,
+        "classes": 54,
+        "students": 12,
+        "staff": 112,
+        "announcements": 9,
+        "equipmentReports": 0,
+        "auditLogs": 26
+      },
+      "note": "Sao lưu an toàn tự động trước khi nhập danh sách học sinh (google_sheets, 1 dòng)"
+    },
+    {
+      "id": "bkp-my03rhhc-4a109d",
+      "type": "pre_restore",
+      "createdAt": "2026-12-23T12:22:10.752Z",
+      "createdByUid": "u-admin",
+      "createdByName": "Huỳnh Trung Lập",
+      "status": "success",
+      "sizeBytes": 327474,
+      "checksumSha256": "0cdbbbe265d056d4ae64d1f4d945f40fa125ac3f703ea6e236958704c3d74045",
+      "attachmentsCount": 0,
+      "dbVersion": 9,
+      "counts": {
+        "campuses": 3,
+        "classes": 54,
+        "students": 12,
+        "staff": 112,
+        "announcements": 9,
+        "equipmentReports": 0,
+        "auditLogs": 23
+      },
+      "note": "Sao lưu an toàn tự động trước khi nhập phân công GVCN (excel, 1 dòng)"
+    },
+    {
+      "id": "bkp-my01v783-37ba32",
+      "type": "manual",
+      "createdAt": "2026-12-23T11:29:04.851Z",
+      "createdByUid": "u-admin",
+      "createdByName": "Huỳnh Trung Lập",
+      "status": "success",
+      "sizeBytes": 320798,
+      "checksumSha256": "7dd3efc62ee6aaecdb30879f16da826b33ee1c5a123ff6c4f1768867d8970e96",
+      "attachmentsCount": 0,
+      "dbVersion": 9,
+      "counts": {
+        "campuses": 3,
+        "classes": 54,
+        "students": 12,
+        "staff": 112,
+        "announcements": 9,
+        "equipmentReports": 0,
+        "auditLogs": 17
+      },
+      "note": "Kiểm thử nghiệm thu hệ thống quản trị"
+    },
+    {
+      "id": "bkp-mxzvvpks-271ec6",
+      "type": "pre_restore",
+      "createdAt": "2026-12-23T08:41:30.941Z",
+      "createdByUid": "system",
+      "createdByName": "Hệ thống tự động",
+      "status": "success",
+      "sizeBytes": 280585,
+      "checksumSha256": "0d8f149d6a46d915797eecccb8a2e535435564dc760c92e12123f97bfd061434",
+      "attachmentsCount": 0,
+      "dbVersion": 4,
+      "counts": {
+        "campuses": 3,
+        "classes": 54,
+        "students": 12,
+        "staff": 112,
+        "announcements": 9,
+        "equipmentReports": 0,
+        "auditLogs": 3
+      },
+      "note": "Sao lưu tự động trước khi đồng bộ chuẩn hóa Phân hệ Đảng bộ với danh sách nhân sự thực tế"
+    },
+    {
+      "id": "bkp-mxzqw3t8-728837",
+      "type": "auto_daily",
+      "createdAt": "2026-12-23T06:21:51.308Z",
+      "createdByUid": "system",
+      "createdByName": "Hệ thống tự động",
+      "status": "success",
+      "sizeBytes": 279632,
+      "checksumSha256": "fdba3940384d5553a2ecb740c23781df9627b8e1b002061d9500ca652a7c39b3",
+      "attachmentsCount": 0,
+      "dbVersion": 4,
+      "counts": {
+        "campuses": 3,
+        "classes": 54,
+        "students": 12,
+        "staff": 112,
+        "announcements": 9,
+        "equipmentReports": 0,
+        "auditLogs": 2
+      },
+      "note": "Bản sao lưu tự động định kỳ hằng ngày"
+    }
+  ]
+}

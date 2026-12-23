@@ -1,0 +1,52 @@
+{
+  "sessions": {
+    "ses-mxzyj8ec-d0342c": {
+      "sid": "ses-mxzyj8ec-d0342c",
+      "uid": "u-admin",
+      "username": "admin",
+      "fullName": "Huỳnh Trung Lập",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-23T09:55:47.652Z",
+      "lastActiveAt": "2026-12-23T09:55:47.652Z",
+      "exp": 1798106147597
+    },
+    "ses-mxzyjtq5-0fd73a": {
+      "sid": "ses-mxzyjtq5-0fd73a",
+      "uid": "u-admin",
+      "username": "admin",
+      "fullName": "Huỳnh Trung Lập",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-23T09:56:15.293Z",
+      "lastActiveAt": "2026-12-23T09:56:15.346Z",
+      "exp": 1798106175242
+    },
+    "ses-my01v74c-253a94": {
+      "sid": "ses-my01v74c-253a94",
+      "uid": "u-admin",
+      "username": "admin",
+      "fullName": "Huỳnh Trung Lập",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-23T11:29:04.716Z",
+      "lastActiveAt": "2026-12-23T11:29:04.863Z",
+      "exp": 1798111744659
+    },
+    "ses-my01v778-7270db": {
+      "sid": "ses-my01v778-7270db",
+      "uid": "u-st-981990141",
+      "username": "ngocanh091193@gmail.com",
+      "fullName": "Trần Thị Ngọc Anh",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-23T11:29:04.820Z",
+      "lastActiveAt": "2026-12-23T11:29:04.825Z",
+      "exp": 1798111744820
+    }
+  },
+  "revokedSessionIds": {
+    "ses-my083ohb-55a6ef": "2026-12-23T14:23:38.203Z",
+    "ses-my083ogh-c12cbb": "2026-12-23T14:23:38.210Z"
+  }
+}
